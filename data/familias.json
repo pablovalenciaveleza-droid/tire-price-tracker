@@ -1,8 +1,8 @@
 {
   "Continental|PowerContact 2":      { "raiz": "power ?contact?",   "sufijo": "2",     "aliases": ["cpc2"] },
-  "Continental|CrossContact ATR":    { "raiz": "cross ?contact?",   "sufijo": "atr",   "aliases": [] },
-  "Continental|CrossContact LX25":   { "raiz": "cross ?contact?",   "sufijo": "lx ?25", "aliases": [] },
-  "Continental|ContiCrossContact AT": { "raiz": "cross ?contact?",  "sufijo": "at",    "aliases": [] },
+  "Continental|CrossContact ATR":    { "raiz": "cross ?contact?",   "sufijo": "atr",   "aliases": ["ccatr"] },
+  "Continental|CrossContact LX25":   { "raiz": "cross ?contact?",   "sufijo": "lx ?25", "aliases": ["cclx25"] },
+  "Continental|ContiCrossContact AT": { "raiz": "cross ?contact?",  "sufijo": "at",    "aliases": ["ccat"] },
   "Continental|ProContact RX":       { "raiz": "pro ?contact?",     "sufijo": "rx",    "aliases": [] },
   "Continental|ExtremeContact Sport": { "raiz": "extreme ?contact?", "sufijo": "sport", "aliases": [] },
   "Continental|ContiPremiumContact 5": { "raiz": "premium ?contact?", "sufijo": "5",    "aliases": [] }

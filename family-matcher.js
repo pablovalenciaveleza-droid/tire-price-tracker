@@ -24,8 +24,13 @@ function familyMatch(ref, titulo) {
   if (!t.includes(strip(ref.marca))) return false;
   if (!sizeMatches(ref.medida, titulo)) return false;
   if (familyRegex(ref).test(t)) return true;
-  const aliases = (ref.aliases || []).map(strip);
-  return aliases.some((a) => a && t.includes(a));
+  // Aliases (ej. abreviaturas de La Rueda: "ccatr", "cclx25", "ccat") con límites de
+  // palabra para que un alias no matchee dentro de otro (p.ej. "ccat" NO en "ccatr").
+  return (ref.aliases || []).some((a) => {
+    if (!a) return false;
+    const na = strip(a).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(?<![a-z0-9])${na}(?![a-z0-9])`, 'i').test(t);
+  });
 }
 
 // Devuelve el candidato exacto para la referencia, o null. Nunca aproximado.

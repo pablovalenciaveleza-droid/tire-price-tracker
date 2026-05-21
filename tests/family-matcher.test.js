@@ -45,6 +45,15 @@ test('medida distinta → NO', () => {
   assert.ok(!familyMatch(atr, 'Continental CrossContact ATR 235/65R17'));
 });
 
+test('alias con límite de palabra: ccatr matchea, ccat NO matchea dentro de ccatr', () => {
+  const atrAlias = { ...atr, aliases: ['ccatr'] };
+  const atAlias = { marca: 'Continental', medida: '215/65R16', raiz: 'cross ?contact?', sufijo: 'at', aliases: ['ccat'] };
+  // Título estilo La Rueda: "Continental ATR 215/65R16 98H FR CCATR"
+  const tituloLaRueda = 'Continental ATR 215/65R16 98H FR CCATR';
+  assert.ok(familyMatch(atrAlias, tituloLaRueda), 'ccatr debe matchear el título de La Rueda');
+  assert.ok(!familyMatch(atAlias, tituloLaRueda), 'ccat NO debe matchear dentro de ccatr');
+});
+
 test('pickExact elige el de la familia, o null', () => {
   const cands = [
     { titulo: 'Continental CrossContact LX25 215/65R16', url: 'u-lx' },
