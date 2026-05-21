@@ -15,7 +15,8 @@ function strip(s) {
 
 // Construye la regex de familia a partir de raiz+sufijo (ambos son fragmentos regex).
 function familyRegex(ref) {
-  return new RegExp(`${ref.raiz}\\s*${ref.sufijo}(?![a-z0-9])`, 'i');
+  const suf = ref.sufijo ? `\\s*${ref.sufijo}` : ''; // familias sin sufijo (ej. UltraContact)
+  return new RegExp(`${ref.raiz}${suf}(?![a-z0-9])`, 'i');
 }
 
 // ¿El título corresponde a esta referencia (marca + medida + familia)?
@@ -23,6 +24,9 @@ function familyMatch(ref, titulo) {
   const t = strip(titulo);
   if (!t.includes(strip(ref.marca))) return false;
   if (!sizeMatches(ref.medida, titulo)) return false;
+  // Términos que DESCARTAN el match (ej. PowerContact 2 excluye "premium" para no
+  // confundirse con PremiumContact 2, que La Rueda etiqueta erróneamente como "CPC2").
+  if ((ref.excluir || []).some((x) => x && t.includes(strip(x)))) return false;
   if (familyRegex(ref).test(t)) return true;
   // Aliases (ej. abreviaturas de La Rueda: "ccatr", "cclx25", "ccat") con límites de
   // palabra para que un alias no matchee dentro de otro (p.ej. "ccat" NO en "ccatr").

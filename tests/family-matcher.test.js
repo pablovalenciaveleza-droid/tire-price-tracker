@@ -54,6 +54,18 @@ test('alias con límite de palabra: ccatr matchea, ccat NO matchea dentro de cca
   assert.ok(!familyMatch(atAlias, tituloLaRueda), 'ccat NO debe matchear dentro de ccatr');
 });
 
+test('excluir gana sobre alias: CPC2 + "Premium" NO cuenta como PowerContact 2', () => {
+  const pc2excl = { marca: 'Continental', medida: '195/65R15', raiz: 'power ?contact?', sufijo: '2', aliases: ['cpc2'], excluir: ['premium'] };
+  assert.ok(!familyMatch(pc2excl, 'Continental CPC2 ContiPremiumContact 2 D8 195/65R15'), '"premium" debe excluir aunque tenga alias cpc2');
+  assert.ok(familyMatch(pc2excl, 'Continental PowerContact 2 195/65R15 91H'), 'PowerContact 2 sí matchea');
+});
+
+test('UltraContact (familia sin sufijo) matchea', () => {
+  const ultra = { marca: 'Continental', medida: '195/65R15', raiz: 'ultra ?contact?', sufijo: '', aliases: [] };
+  assert.ok(familyMatch(ultra, 'CONTINENTAL UltraContact 195/65R15 91H'));
+  assert.ok(!familyMatch(ultra, 'Continental PowerContact 2 195/65R15'));
+});
+
 test('pickExact elige el de la familia, o null', () => {
   const cands = [
     { titulo: 'Continental CrossContact LX25 215/65R16', url: 'u-lx' },

@@ -3,9 +3,9 @@ const { test } = require('node:test');
 const assert = require('node:assert');
 const { loadReferencias } = require('../referencias');
 
-test('carga las 13 referencias del CSV', () => {
+test('carga las 12 referencias del CSV (sin ProContact RX)', () => {
   const refs = loadReferencias();
-  assert.strictEqual(refs.length, 13);
+  assert.strictEqual(refs.length, 12);
 });
 
 test('cada referencia tiene los campos requeridos y familia resuelta', () => {
@@ -14,8 +14,9 @@ test('cada referencia tiene los campos requeridos y familia resuelta', () => {
     assert.strictEqual(typeof r.pvpInterllantas, 'number');
     assert.ok(r.pvpInterllantas > 0);
     assert.ok(r.raiz, `falta raiz en ${r.familia}`);
-    assert.ok(r.sufijo, `falta sufijo en ${r.familia}`);
+    assert.strictEqual(typeof r.sufijo, 'string', `sufijo debe ser string en ${r.familia}`); // puede ser '' (ej. UltraContact)
     assert.ok(Array.isArray(r.aliases));
+    assert.ok(Array.isArray(r.excluir));
   }
 });
 

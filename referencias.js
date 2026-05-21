@@ -34,6 +34,7 @@ function loadReferencias(csvPath = CSV_PATH, familiasPath = FAMILIAS_PATH) {
       raiz: fam.raiz,
       sufijo: fam.sufijo,
       aliases: fam.aliases || [],
+      excluir: fam.excluir || [],
     };
   });
 }
