@@ -17,7 +17,9 @@ function extractJsonLdOffer(html) {
     for (const node of nodes) {
       const offers = node && node.offers;
       const offer = Array.isArray(offers) ? offers[0] : offers;
-      if (offer && offer.price != null) { price = parseCop(String(offer.price)); return; }
+      // El precio de JSON-LD es un número (ej. "320943.00", "343920.0") con punto
+      // como separador DECIMAL, no de miles → parseFloat + redondeo (no parseCop).
+      if (offer && offer.price != null) { price = Math.round(parseFloat(offer.price)); return; }
     }
   });
   return price;

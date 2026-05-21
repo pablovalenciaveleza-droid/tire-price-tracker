@@ -17,6 +17,13 @@ test('extractJsonLdOffer lee precio de JSON-LD Product', () => {
   assert.strictEqual(extractJsonLdOffer(html), 332900);
 });
 
+test('extractJsonLdOffer maneja precios con decimales (regresión)', () => {
+  const mk = (p) => `<script type="application/ld+json">{"@type":"Product","offers":{"price":"${p}"}}</script>`;
+  assert.strictEqual(extractJsonLdOffer(mk('320943.00')), 320943);
+  assert.strictEqual(extractJsonLdOffer(mk('343920.0')), 343920);
+  assert.strictEqual(extractJsonLdOffer(mk('332900')), 332900);
+});
+
 test('extractJsonLdOffer devuelve null si no hay JSON-LD', () => {
   assert.strictEqual(extractJsonLdOffer('<html></html>'), null);
 });

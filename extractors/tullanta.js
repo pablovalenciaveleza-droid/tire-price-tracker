@@ -1,36 +1,12 @@
 const cheerio = require('cheerio');
-const { parseCop, computeDiscount, detectBenefits, detectWarranty } = require('./helpers');
-
-/**
- * Extract the offer price from JSON-LD, treating the value as a float
- * (e.g. "320943.00") and rounding to the nearest integer.
- */
-function extractJsonLdPrice(html) {
-  const $ = cheerio.load(html);
-  let price = null;
-  $('script[type="application/ld+json"]').each((_, el) => {
-    if (price !== null) return;
-    let data;
-    try { data = JSON.parse($(el).contents().text()); } catch { return; }
-    const nodes = Array.isArray(data) ? data : (data['@graph'] || [data]);
-    for (const node of nodes) {
-      const offers = node && node.offers;
-      const offer = Array.isArray(offers) ? offers[0] : offers;
-      if (offer && offer.price != null) {
-        price = Math.round(parseFloat(String(offer.price)));
-        return;
-      }
-    }
-  });
-  return price;
-}
+const { parseCop, extractJsonLdOffer, computeDiscount, detectBenefits, detectWarranty } = require('./helpers');
 
 function parse(html) {
   const $ = cheerio.load(html);
   const bodyText = $('body').text();
 
   // Discounted price from JSON-LD (canonical) — price field is a decimal like "320943.00":
-  const discount = extractJsonLdPrice(html);
+  const discount = extractJsonLdOffer(html);
 
   // Normal/regular price: "PRECIO REGULAR" block is <span class="pr pr2"><span>$345,100</span></span>
   const normalText = $('span.pr2 span').first().text();
