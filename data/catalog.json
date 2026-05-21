@@ -1,0 +1,73 @@
+{
+  "185/60R14|Continental|PowerContact 2": {
+    "ref": {
+      "brand": "Continental",
+      "model": "PowerContact 2",
+      "size": "185/60R14",
+      "interllantasPrice": 331900,
+      "aliases": [
+        "powercontact 2",
+        "power contac 2",
+        "cpc2",
+        "power contact 02",
+        "fr powercontact 2"
+      ],
+      "knownUrls": {
+        "virtualllantas": "https://www.virtualllantas.com/llanta-continental-powercontact-2-185-60r14_25033",
+        "tullanta": "https://tullanta.com/llantas/continental/power-contac-2/185-60-14/27052",
+        "alkosto": "https://www.alkosto.com/llanta-continental-cpc2-185-60-r14/p/051342184262"
+      }
+    },
+    "interllantasPrice": 331900,
+    "sites": {
+      "virtualllantas": {
+        "productUrl": "https://www.virtualllantas.com/llanta-continental-powercontact-2-185-60r14_25033",
+        "priceNormal": 530800,
+        "priceDiscount": 371800,
+        "discountPct": 30,
+        "offerLabel": "30%\n                DCTO",
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": "5 años",
+        "available": true,
+        "status": "exacto",
+        "lastChecked": "2026-05-21T13:57:31.831Z"
+      },
+      "tullanta": {
+        "productUrl": "https://tullanta.com/llantas/continental/power-contac-2/185-60-14/27052",
+        "priceNormal": 345100,
+        "priceDiscount": 320943,
+        "discountPct": 7,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis",
+          "instalación gratis"
+        ],
+        "warranty": null,
+        "available": true,
+        "status": "exacto",
+        "lastChecked": "2026-05-21T13:57:32.153Z"
+      },
+      "alkosto": {
+        "productUrl": "https://www.alkosto.com/llanta-continental-cpc2-185-60-r14/p/051342184262",
+        "priceNormal": 429900,
+        "priceDiscount": 343920,
+        "discountPct": 20,
+        "offerLabel": "-20%",
+        "benefits": [
+          "instalación gratis"
+        ],
+        "warranty": "1 años",
+        "available": true,
+        "status": "exacto",
+        "lastChecked": "2026-05-21T13:57:44.948Z"
+      },
+      "larueda": {
+        "available": false,
+        "status": "no_disponible",
+        "lastChecked": "2026-05-21T13:57:44.949Z"
+      }
+    }
+  }
+}
