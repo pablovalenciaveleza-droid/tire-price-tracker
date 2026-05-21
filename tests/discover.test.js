@@ -1,20 +1,24 @@
+'use strict';
 const { test } = require('node:test');
 const assert = require('node:assert');
-const { pickCandidate } = require('../discover');
+const { discover } = require('../discover');
 
-const ref = { brand: 'Continental', model: 'PowerContact 2', size: '185/60R14', aliases: ['cpc2', 'power contac 2'] };
+const ref = { marca: 'Continental', medida: '215/65R16', raiz: 'cross ?contact?', sufijo: 'atr', aliases: [] };
 
-test('pickCandidate elige el producto que matchea exacto', () => {
-  const candidates = [
-    { title: 'Llanta CONTINENTAL EcoContact 6 185/60R14', url: 'u1' },
-    { title: 'Llanta CONTINENTAL POWER CONTAC 2 185/60 R14', url: 'u2' },
-  ];
-  const r = pickCandidate(ref, candidates);
-  assert.strictEqual(r.url, 'u2');
-  assert.strictEqual(r.matched, 'exacto');
+test('discover devuelve el link del candidato exacto (search inyectado)', async () => {
+  const fakeSearch = async () => ([
+    { titulo: 'Continental CrossContact LX25 215/65R16', url: 'u-lx' },
+    { titulo: 'Continental CrossContact ATR 215/65R16',  url: 'u-atr' },
+  ]);
+  const r = await discover(ref, 'larueda', fakeSearch);
+  assert.deepStrictEqual(r, { url: 'u-atr', titulo: 'Continental CrossContact ATR 215/65R16' });
 });
 
-test('pickCandidate devuelve null si nada matchea exacto ni aproximado', () => {
-  const candidates = [{ title: 'Llanta PIRELLI P400 195/65R15', url: 'x' }];
-  assert.strictEqual(pickCandidate(ref, candidates), null);
+test('discover devuelve null si no hay candidato exacto (no sustituye)', async () => {
+  const fakeSearch = async () => ([{ titulo: 'Continental EcoContact 6 215/65R16', url: 'x' }]);
+  assert.strictEqual(await discover(ref, 'larueda', fakeSearch), null);
+});
+
+test('discover lanza si la tienda no tiene adaptador', async () => {
+  await assert.rejects(() => discover(ref, 'inexistente'));
 });
