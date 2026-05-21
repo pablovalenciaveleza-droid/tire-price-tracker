@@ -12,7 +12,7 @@ async function refreshSite(siteState, deps) {
           ...siteState,
           productUrl: newUrl,
           ...retry,
-          status: siteState.status === 'no_disponible' ? 'exacto' : (siteState.status || 'exacto'),
+          status: ['no_disponible', 'revisar_manual'].includes(siteState.status) ? 'exacto' : (siteState.status || 'exacto'),
         };
       }
     }

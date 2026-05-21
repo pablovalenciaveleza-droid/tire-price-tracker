@@ -1,5 +1,7 @@
 const cheerio = require('cheerio');
 
+// Solo seguro para strings COP donde "." (o ",") es separador de MILES (ej. "$345.100" → 345100).
+// Para precios numéricos de JSON-LD con decimales (ej. "320943.00") usa Math.round(parseFloat(s)).
 function parseCop(text) {
   if (!text) return null;
   const digits = String(text).replace(/[^\d]/g, '');
