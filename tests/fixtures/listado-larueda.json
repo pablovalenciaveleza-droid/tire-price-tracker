@@ -1,0 +1,650 @@
+{
+  "products": [
+    {
+      "id": 5099,
+      "slug": 5099,
+      "title": "215/65R16 98H FR CCLX2",
+      "brand": {
+        "name": "CONTINENTAL",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/CONTINENTAL.png",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CONTICROSSCONTACT_LX2/CONTICROSSCONTACT_LX2 _VISTA_A.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CONTICROSSCONTACT_LX2/CONTICROSSCONTACT_LX2 _VISTA_B.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CONTICROSSCONTACT_LX2/CONTICROSSCONTACT_LX2 _VISTA_C.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CONTICROSSCONTACT_LX2/CONTICROSSCONTACT_LX2 _VISTA_D.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CONTICROSSCONTACT_LX2/CONTICROSSCONTACT_LX2 _VISTA_E.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 633426,
+        "original": 665098,
+        "discountPercentage": 0,
+        "iva": 19,
+        "currentWithoutIva": 532291,
+        "promotionLabel": "PROMO CONTI",
+        "showDiscountTitle": false
+      },
+      "promotionalBars": [
+        {
+          "text": "PROMO CONTI",
+          "imageLeft": "https://api.larueda.com.co/imagenes/cenefa/izquierda_new.webp",
+          "imageRight": "https://api.larueda.com.co/imagenes/cenefa/derecha_new.webp",
+          "textPromo": "¡Ahorra ya! 2 llantas = 9% | 4 llantas = 8%",
+          "colorBackground": "#000000",
+          "colorText": "#FFFFFF",
+          "colorTitle": "#FFCC66",
+          "colorBorder": "#FFCC66",
+          "imageAdditional": null
+        }
+      ],
+      "stock": "available",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "H (210 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "98"
+        },
+        {
+          "label": "Modelo",
+          "description": "CROSSCONTACT LX2"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 6103,
+      "slug": 6103,
+      "title": "215/65R16 98H FR CCATR",
+      "brand": {
+        "name": "CONTINENTAL",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/CONTINENTAL.png",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_ATR/CROOSCONTACT_ATR_VISTA_A.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_ATR/CROOSCONTACT_ATR_VISTA_B.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_ATR/CROOSCONTACT_ATR_VISTA_C.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_ATR/CROOSCONTACT_ATR_VISTA_E.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_ATR/CROOSCONTACT_ATR_VISTA_G.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 656868,
+        "original": 689712,
+        "discountPercentage": 0,
+        "iva": 19,
+        "currentWithoutIva": 551990,
+        "promotionLabel": "PROMO CONTI",
+        "showDiscountTitle": false
+      },
+      "promotionalBars": [
+        {
+          "text": "PROMO CONTI",
+          "imageLeft": "https://api.larueda.com.co/imagenes/cenefa/izquierda_new.webp",
+          "imageRight": "https://api.larueda.com.co/imagenes/cenefa/derecha_new.webp",
+          "textPromo": "¡Ahorra ya! 2 llantas = 9% | 4 llantas = 8%",
+          "colorBackground": "#000000",
+          "colorText": "#FFFFFF",
+          "colorTitle": "#FFCC66",
+          "colorBorder": "#FFCC66",
+          "imageAdditional": null
+        }
+      ],
+      "stock": "available",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "T (190 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "98"
+        },
+        {
+          "label": "Modelo",
+          "description": "ATR"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 12018,
+      "slug": 12018,
+      "title": "215/65R16 98H FR CCLX25",
+      "brand": {
+        "name": "CONTINENTAL",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/CONTINENTAL.png",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_LX25/CROSSCONTACT LX 25 - VISTA A.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_LX25/CrossContact_LX_25_2.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_LX25/CROSSCONTACT LX 25 - VISTA C.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/CONTINENTAL/CROSSCONTACT_LX25/CROSSCONTACT_LX_25_VISTA_D.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 618788,
+        "original": 649728,
+        "discountPercentage": 0,
+        "iva": 19,
+        "currentWithoutIva": 519990,
+        "promotionLabel": "PROMO CONTI",
+        "showDiscountTitle": false
+      },
+      "promotionalBars": [
+        {
+          "text": "PROMO CONTI",
+          "imageLeft": "https://api.larueda.com.co/imagenes/cenefa/izquierda_new.webp",
+          "imageRight": "https://api.larueda.com.co/imagenes/cenefa/derecha_new.webp",
+          "textPromo": "¡Ahorra ya! 2 llantas = 9% | 4 llantas = 8%",
+          "colorBackground": "#000000",
+          "colorText": "#FFFFFF",
+          "colorTitle": "#FFCC66",
+          "colorBorder": "#FFCC66",
+          "imageAdditional": null
+        }
+      ],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "H (210 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "98"
+        },
+        {
+          "label": "Modelo",
+          "description": "CrossContact LX25"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 12431,
+      "slug": 12431,
+      "title": "215/65R16 GRABBER GT PLUS",
+      "brand": {
+        "name": "GENERAL",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Logo GT Fondo Blanco.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_GT_ PLUS/General Tire Grabber GT Plus 30CMtn.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_GT_ PLUS/General Tire Grabber GT Plus 0.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenesfotosGENERALGENERAL_GRABBER_ATXGENERAL GRABBER ATX -VISTA CCM.wp.webp\""
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_GT_ PLUS/General Tire Grabber GT Plus 0.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_GT_ PLUS/General Tire Grabber GT Plus 0.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 546198,
+        "original": 573509,
+        "discountPercentage": 0,
+        "iva": 19,
+        "currentWithoutIva": 458990,
+        "promotionLabel": "PROMO CONTI",
+        "showDiscountTitle": false
+      },
+      "promotionalBars": [
+        {
+          "text": "PROMO CONTI",
+          "imageLeft": "https://api.larueda.com.co/imagenes/cenefa/izquierda_new.webp",
+          "imageRight": "https://api.larueda.com.co/imagenes/cenefa/derecha_new.webp",
+          "textPromo": "¡Ahorra ya! 2 llantas = 9% | 4 llantas = 8%",
+          "colorBackground": "#000000",
+          "colorText": "#FFFFFF",
+          "colorTitle": "#FFCC66",
+          "colorBorder": "#FFCC66",
+          "imageAdditional": null
+        }
+      ],
+      "stock": "available",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "H (210 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "98"
+        },
+        {
+          "label": "Modelo",
+          "description": "GRABBER GT PLUS"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 14836,
+      "slug": 14836,
+      "title": "215/65R16 98T FR GRAB ATX     BES. AUSFÜ",
+      "brand": {
+        "name": "GENERAL",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Logo GT Fondo Blanco.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_ATX/GENERAL_GRABBER_ATX_VISTA_ACMtn.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_ATX/GENERAK GRABBER ATX - VISTA B.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_ATX/GENERAL GRABBER ATX -VISTA CCM.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_ATX/GENERAL_GRABBER_ATX_VISTA_D.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/GENERAL/GENERAL_GRABBER_ATX/GENERAL_GRABBER_ATX_VISTA_F.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 586541,
+        "original": 616408,
+        "discountPercentage": 5,
+        "iva": 19,
+        "currentWithoutIva": 492892,
+        "promotionLabel": "REMATE",
+        "showDiscountTitle": true
+      },
+      "promotionalBars": [],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "T (190 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "98"
+        },
+        {
+          "label": "Modelo",
+          "description": "GRABBER A/TX"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 15087,
+      "slug": 15087,
+      "title": "Llanta Nexen CT8 215/65R16",
+      "brand": {
+        "name": "NEXEN",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Nexen.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian_CT8/RO_CT8_1.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian_CT8/RO_CT8_2CM.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian_CT8/RO_CT8_3.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian_CT8/RO_CT8_4CM.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 487425,
+        "original": 649899,
+        "discountPercentage": 25,
+        "iva": 19,
+        "currentWithoutIva": 409600.84,
+        "promotionLabel": "PRECIO BASE",
+        "showDiscountTitle": true
+      },
+      "promotionalBars": [],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "T (190 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "109"
+        },
+        {
+          "label": "Modelo",
+          "description": "CT8"
+        },
+        {
+          "label": "Construcción",
+          "description": "AUTO"
+        }
+      ]
+    },
+    {
+      "id": 15472,
+      "slug": 15472,
+      "title": "215/65R16 RO AT NEXEN",
+      "brand": {
+        "name": "NEXEN",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Nexen.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/SIN_MARCA/RO_AT/RO_AT_FOTO1.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/SIN_MARCA/RO_AT/RO_AT_FOTO2.webp"
+        }
+      ],
+      "price": {
+        "current": 584925,
+        "original": 779900,
+        "discountPercentage": 25,
+        "iva": 19,
+        "currentWithoutIva": 491533.61,
+        "promotionLabel": "PRECIO BASE",
+        "showDiscountTitle": true
+      },
+      "promotionalBars": [],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "0 (0 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "0"
+        },
+        {
+          "label": "Modelo",
+          "description": "RO AT"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 15473,
+      "slug": 15473,
+      "title": "215/65R16 RO GTX NEXEN",
+      "brand": {
+        "name": "NEXEN",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Nexen.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Front.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Left Side (2).wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Right Side.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Side.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 409435,
+        "original": 629900,
+        "discountPercentage": 35,
+        "iva": 19,
+        "currentWithoutIva": 344063.03,
+        "promotionLabel": "PRECIO BASE",
+        "showDiscountTitle": true
+      },
+      "promotionalBars": [],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "0 (0 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "0"
+        },
+        {
+          "label": "Modelo",
+          "description": "RO GTX"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    },
+    {
+      "id": 15474,
+      "slug": 15474,
+      "title": "215/65R16 RO GTX NEXEN",
+      "brand": {
+        "name": "NEXEN",
+        "logo": {
+          "url": "https://api.larueda.com.co/imagenes/marcas/Nexen.jpg",
+          "width": 80,
+          "height": 24
+        }
+      },
+      "rating": 4.5,
+      "medias": [
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Front.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Left Side (2).wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Right Side.wp.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://api.larueda.com.co/imagenes/fotos/nexen/Roadian GTX/ROADIAN GTX-Side.wp.webp"
+        }
+      ],
+      "price": {
+        "current": 419930,
+        "original": 599900,
+        "discountPercentage": 30,
+        "iva": 19,
+        "currentWithoutIva": 352882.35,
+        "promotionLabel": "PRECIO BASE",
+        "showDiscountTitle": true
+      },
+      "promotionalBars": [],
+      "stock": "unavailable",
+      "features": [
+        {
+          "label": "Medidas",
+          "description": "215/65R16.0"
+        },
+        {
+          "label": "Índice de velocidad",
+          "description": "0 (0 KM/H)"
+        },
+        {
+          "label": "Índice de carga",
+          "description": "0"
+        },
+        {
+          "label": "Modelo",
+          "description": "RO GTX"
+        },
+        {
+          "label": "Construcción",
+          "description": "CAMIONETA"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "totalRecords": 9,
+    "totalPages": 1,
+    "currentPage": 0
+  }
+}
