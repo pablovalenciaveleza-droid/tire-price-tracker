@@ -3,8 +3,7 @@
 //   node index.js          → todas las referencias de data/referencias.csv
 //   node index.js --lote   → solo el lote de validación (3 refs)
 const { run } = require('./engine');
-// TODO T7: adaptar printReport al nuevo shape { ref, pvpInterllantas, tiendas }
-// const { printReport } = require('./report');
+const { printReport } = require('./report');
 
 const LOTE = [
   { familia: 'PowerContact 2', medida: '195/65R15' },
@@ -19,7 +18,6 @@ const filtro = esLote
 
 run({ filtro })
   .then((resultados) => {
-    // TODO T7: replace with printReport once it accepts the new multi-ref shape
-    console.log(JSON.stringify(resultados, null, 2));
+    for (const entry of Object.values(resultados)) printReport(entry);
   })
   .catch((e) => { console.error('Fatal:', e); process.exit(1); });
