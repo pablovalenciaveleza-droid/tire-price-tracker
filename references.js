@@ -10,9 +10,9 @@ const EXAMPLE = {
     virtualllantas: 'https://www.virtualllantas.com/llanta-continental-powercontact-2-185-60r14_25033',
     tullanta: 'https://tullanta.com/llantas/continental/power-contac-2/185-60-14/27052',
     alkosto: 'https://www.alkosto.com/llanta-continental-cpc2-185-60-r14/p/051342184262',
-    // La Rueda NO lleva PowerContact 2 en 185/60R14; el Continental más cercano es
-    // UltraContact (id=15604). URL format: /tienda/<id> (NOT /detalle-producto?producto=<id>).
-    larueda: 'https://larueda.co/tienda/15604',
+    // La Rueda NO lleva PowerContact 2 en 185/60R14 (su Continental más cercano es
+    // UltraContact, id=15604, que es OTRO modelo). Por eso NO se siembra 'larueda' aquí:
+    // la corrida la marcará "no_disponible". Formato de URL de La Rueda: /tienda/<id>.
   },
 };
 module.exports = { EXAMPLE };
