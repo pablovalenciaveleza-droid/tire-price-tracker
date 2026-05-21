@@ -32,7 +32,7 @@
         "warranty": "5 años",
         "available": true,
         "status": "exacto",
-        "lastChecked": "2026-05-21T14:09:25.578Z"
+        "lastChecked": "2026-05-21T15:17:48.737Z"
       },
       "tullanta": {
         "productUrl": "https://tullanta.com/llantas/continental/power-contac-2/185-60-14/27052",
@@ -47,7 +47,7 @@
         "warranty": null,
         "available": true,
         "status": "exacto",
-        "lastChecked": "2026-05-21T14:09:25.978Z"
+        "lastChecked": "2026-05-21T15:17:49.140Z"
       },
       "alkosto": {
         "productUrl": "https://www.alkosto.com/llanta-continental-cpc2-185-60-r14/p/051342184262",
@@ -61,12 +61,12 @@
         "warranty": "1 años",
         "available": true,
         "status": "exacto",
-        "lastChecked": "2026-05-21T14:09:38.593Z"
+        "lastChecked": "2026-05-21T15:17:56.976Z"
       },
       "larueda": {
         "available": false,
         "status": "no_disponible",
-        "lastChecked": "2026-05-21T14:09:38.593Z"
+        "lastChecked": "2026-05-21T15:17:56.976Z"
       }
     }
   }
