@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.alkosto.com)",
+      "WebFetch(domain:larueda.co)",
+      "WebFetch(domain:www.macrollantas.com)",
+      "Bash(node -e \"const p=require\\('puppeteer'\\); console.log\\('Chrome path:', p.executablePath\\(\\)\\); const fs=require\\('fs'\\); console.log\\('Existe Chrome:', fs.existsSync\\(p.executablePath\\(\\)\\)\\);\")",
+      "Bash(node diag-macrollantas.js)",
+      "Bash(node probe-alkosto.js)",
+      "Skill(brainstorming)",
+      "WebFetch(domain:tullanta.com)",
+      "Skill(writing-plans)",
+      "Skill(subagent-driven-development)",
+      "Bash(git init)",
+      "Bash(git config *)",
+      "Bash(git checkout *)",
+      "Bash(npm install *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
