@@ -1,39 +1,25 @@
-// index.js — orquestador de la primera medida
-const { loadCatalog, saveCatalog, upsertSite, refKey } = require('./catalog');
-const { EXAMPLE } = require('./references');
-const { printReport } = require('./report');
+'use strict';
+// index.js — motor multi-referencia. Uso:
+//   node index.js          → todas las referencias de data/referencias.csv
+//   node index.js --lote   → solo el lote de validación (3 refs)
+const { run } = require('./engine');
+// TODO T7: adaptar printReport al nuevo shape { ref, pvpInterllantas, tiendas }
+// const { printReport } = require('./report');
 
-const EXTRACTORS = {
-  virtualllantas: require('./extractors/virtualllantas'),
-  tullanta: require('./extractors/tullanta'),
-  alkosto: require('./extractors/alkosto'),
-  larueda: require('./extractors/larueda'),
-};
+const LOTE = [
+  { familia: 'PowerContact 2', medida: '195/65R15' },
+  { familia: 'CrossContact ATR', medida: '215/65R16' },
+  { familia: 'CrossContact LX25', medida: '215/65R16' },
+];
 
-async function run() {
-  const ref = EXAMPLE;
-  const catalog = loadCatalog();
-  const key = refKey(ref);
-  const known = ref.knownUrls || {};
+const esLote = process.argv.includes('--lote');
+const filtro = esLote
+  ? (r) => LOTE.some((l) => l.familia === r.familia && l.medida === r.medida)
+  : undefined;
 
-  for (const [siteId, extractor] of Object.entries(EXTRACTORS)) {
-    const productUrl = (catalog[key]?.sites?.[siteId]?.productUrl) || known[siteId];
-    if (!productUrl) { upsertSite(catalog, ref, siteId, { available: false, status: 'no_disponible' }); console.log(`[${siteId}] no_disponible (sin link)`); continue; }
-    try {
-      const data = await extractor.extract(productUrl);
-      const raw = data.status || (data.available ? 'exacto' : 'no_disponible');
-      // Normaliza a estados del spec: 'broken'/'error' del extractor → 'revisar_manual'.
-      const status = (raw === 'broken' || raw === 'error') ? 'revisar_manual' : raw;
-      upsertSite(catalog, ref, siteId, { productUrl, ...data, status });
-      console.log(`[${siteId}] ${data.available ? 'OK' : status}`);
-    } catch (e) {
-      upsertSite(catalog, ref, siteId, { productUrl, available: false, status: 'revisar_manual' });
-      console.log(`[${siteId}] error: ${e.message}`);
-    }
-  }
-
-  saveCatalog(catalog);
-  printReport(catalog[key]);
-}
-
-run().catch((e) => { console.error('Fatal:', e); process.exit(1); });
+run({ filtro })
+  .then((resultados) => {
+    // TODO T7: replace with printReport once it accepts the new multi-ref shape
+    console.log(JSON.stringify(resultados, null, 2));
+  })
+  .catch((e) => { console.error('Fatal:', e); process.exit(1); });
