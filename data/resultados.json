@@ -1,0 +1,620 @@
+{
+  "205/55R16|Continental|PowerContact 2": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "PowerContact 2",
+      "medida": "205/55R16"
+    },
+    "pvpInterllantas": 473900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:19:10.760Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 284900,
+        "priceDiscount": 481950,
+        "discountPct": 0,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-powercontact-2/205-55-16/26096",
+        "tituloEncontrado": "CONTINENTAL FR POWERCONTACT 2 205-55-16",
+        "vsInterllantas": "+1.7%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:21.211Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 481938,
+        "priceDiscount": 449563,
+        "discountPct": 7,
+        "offerLabel": "7% remate",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/5061",
+        "tituloEncontrado": "CONTINENTAL PowerContact 2 205/55R16 91H ContiPowerContact 2",
+        "vsInterllantas": "-5.1%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:27.818Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:19:35.567Z"
+      }
+    }
+  },
+  "195/65R15|Continental|PowerContact 2": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "PowerContact 2",
+      "medida": "195/65R15"
+    },
+    "pvpInterllantas": 452900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:19:37.145Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 429899,
+        "priceDiscount": 471240,
+        "discountPct": 0,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis",
+          "instalación gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/powercontact-2/195-65-15/26036",
+        "tituloEncontrado": "CONTINENTAL POWERCONTACT 2 195-65-15",
+        "vsInterllantas": "+4.0%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:37.425Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 468741,
+        "priceDiscount": 379055,
+        "discountPct": 19,
+        "offerLabel": "19% remate",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/5040",
+        "tituloEncontrado": "CONTINENTAL PowerContact 2 195/65R15 91H ContiPowerContact 2",
+        "vsInterllantas": "-16.3%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:42.580Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:19:50.211Z"
+      }
+    }
+  },
+  "175/70R14|Continental|PowerContact 2": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "PowerContact 2",
+      "medida": "175/70R14"
+    },
+    "pvpInterllantas": 357900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:19:51.714Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 362950,
+        "priceDiscount": 355691,
+        "discountPct": 2,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis",
+          "instalación gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/power-contac-2/175-70-14/27051",
+        "tituloEncontrado": "CONTINENTAL POWER CONTAC 2 175-70-14",
+        "vsInterllantas": "-0.6%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:51.945Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 378072,
+        "priceDiscount": 338676,
+        "discountPct": 10,
+        "offerLabel": "10% remate",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/6901",
+        "tituloEncontrado": "CONTINENTAL PowerContact 2 175/70R14 84T ContiPowerContact 2",
+        "vsInterllantas": "-5.4%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:19:57.823Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:05.408Z"
+      }
+    }
+  },
+  "205/65R15|Continental|PowerContact 2": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "PowerContact 2",
+      "medida": "205/65R15"
+    },
+    "pvpInterllantas": 523515,
+    "tiendas": {
+      "virtualllantas": {
+        "found": true,
+        "priceNormal": 666900,
+        "priceDiscount": 594900,
+        "discountPct": 11,
+        "offerLabel": "11%\n                DCTO",
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": "5 años",
+        "url": "https://www.virtualllantas.com/llanta-continental-powercontact-2-205-65r15_22681",
+        "tituloEncontrado": "continental powercontact 2 205 65r15",
+        "vsInterllantas": "+13.6%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:08.271Z"
+      },
+      "tullanta": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:08.272Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 568332,
+        "priceDiscount": 521406,
+        "discountPct": 8,
+        "offerLabel": "8% remate",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/5073",
+        "tituloEncontrado": "CONTINENTAL PowerContact 2 205/65R15 94T ContiPowerContact",
+        "vsInterllantas": "-0.4%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:14.160Z"
+      },
+      "alkosto": {
+        "found": true,
+        "priceNormal": 620900,
+        "priceDiscount": 527765,
+        "discountPct": 15,
+        "offerLabel": "-15%",
+        "benefits": [
+          "instalación gratis"
+        ],
+        "warranty": "1 años",
+        "url": "https://www.alkosto.com/llanta-continental-power-contact-2-205-65-r15-94t/p/051342184132",
+        "tituloEncontrado": "Llanta CONTINENTAL Power Contact 2 205/65 R15 94T Automóvil",
+        "vsInterllantas": "+0.8%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:29.016Z"
+      }
+    }
+  },
+  "195/55R16|Continental|PowerContact 2": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "PowerContact 2",
+      "medida": "195/55R16"
+    },
+    "pvpInterllantas": 474033,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:30.939Z"
+      },
+      "tullanta": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:30.939Z"
+      },
+      "larueda": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:31.521Z"
+      },
+      "alkosto": {
+        "found": true,
+        "priceNormal": 585900,
+        "priceDiscount": 585900,
+        "discountPct": 0,
+        "offerLabel": null,
+        "benefits": [
+          "instalación gratis"
+        ],
+        "warranty": "1 años",
+        "url": "https://www.alkosto.com/llanta-continental-power-contact-2-195-55-r16-87h/p/051342194810",
+        "tituloEncontrado": "Llanta CONTINENTAL Power Contact 2 195/55 R16 87H",
+        "vsInterllantas": "+23.6%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:46.420Z"
+      }
+    }
+  },
+  "215/65R16|Continental|CrossContact ATR": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "CrossContact ATR",
+      "medida": "215/65R16"
+    },
+    "pvpInterllantas": 613859,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:20:47.977Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 690200,
+        "priceDiscount": 648788,
+        "discountPct": 6,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-crosscontact-atr/215-65-16/26109",
+        "tituloEncontrado": "CONTINENTAL FR CROSSCONTACT ATR 215-65-16",
+        "vsInterllantas": "+5.7%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:48.255Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 689712,
+        "priceDiscount": 656868,
+        "discountPct": 5,
+        "offerLabel": "5%",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/6103",
+        "tituloEncontrado": "CONTINENTAL ATR 215/65R16 98H FR CCATR",
+        "vsInterllantas": "+7.0%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:20:53.550Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:01.189Z"
+      }
+    }
+  },
+  "215/65R16|Continental|CrossContact LX25": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "CrossContact LX25",
+      "medida": "215/65R16"
+    },
+    "pvpInterllantas": 573945,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:03.478Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 611660,
+        "priceDiscount": 562727,
+        "discountPct": 8,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-crosscontact-lx25/215-65-16/26108",
+        "tituloEncontrado": "CONTINENTAL FR CROSSCONTACT LX25 215-65-16",
+        "vsInterllantas": "-2.0%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:21:03.849Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 649728,
+        "priceDiscount": 618788,
+        "discountPct": 5,
+        "offerLabel": "5%",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/12018",
+        "tituloEncontrado": "CONTINENTAL CrossContact LX25 215/65R16 98H FR CCLX25",
+        "vsInterllantas": "+7.8%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:21:09.085Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:15.840Z"
+      }
+    }
+  },
+  "235/65R17|Continental|ContiCrossContact AT": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "ContiCrossContact AT",
+      "medida": "235/65R17"
+    },
+    "pvpInterllantas": 458900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:17.514Z"
+      },
+      "tullanta": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:17.515Z"
+      },
+      "larueda": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:18.248Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:25.822Z"
+      }
+    }
+  },
+  "225/45R17|Continental|ProContact RX": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "ProContact RX",
+      "medida": "225/45R17"
+    },
+    "pvpInterllantas": 592824,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:27.487Z"
+      },
+      "tullanta": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:27.487Z"
+      },
+      "larueda": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:28.132Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:36.122Z"
+      }
+    }
+  },
+  "225/45R17|Continental|ExtremeContact Sport": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "ExtremeContact Sport",
+      "medida": "225/45R17"
+    },
+    "pvpInterllantas": 402900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:37.463Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 684250,
+        "priceDiscount": 615825,
+        "discountPct": 10,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-extremecontact-sport-sp02/225-45-17/26218",
+        "tituloEncontrado": "CONTINENTAL FR EXTREMECONTACT SPORT SP02 225-45-17",
+        "vsInterllantas": "+52.8%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:21:37.719Z"
+      },
+      "larueda": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:38.341Z"
+      },
+      "alkosto": {
+        "found": true,
+        "priceNormal": 827900,
+        "priceDiscount": 738900,
+        "discountPct": 11,
+        "offerLabel": "-10%",
+        "benefits": [
+          "instalación gratis"
+        ],
+        "warranty": "1 años",
+        "url": "https://www.alkosto.com/llanta-continental-extreme-contact-sport-02-91w-225-45-r17/p/051342074617",
+        "tituloEncontrado": "Llanta CONTINENTAL Extreme Contact Sport 02 91W 225/45 R17 Automóvil",
+        "vsInterllantas": "+83.4%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:21:53.067Z"
+      }
+    }
+  },
+  "265/60R18|Continental|CrossContact ATR": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "CrossContact ATR",
+      "medida": "265/60R18"
+    },
+    "pvpInterllantas": 1170900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:21:54.709Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 1295900,
+        "priceDiscount": 1280440,
+        "discountPct": 1,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-crosscontact-atr/265-60-18/26375",
+        "tituloEncontrado": "CONTINENTAL FR CROSSCONTACT ATR 265-60-18",
+        "vsInterllantas": "+9.4%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:21:54.950Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 1302850,
+        "priceDiscount": 1240809,
+        "discountPct": 5,
+        "offerLabel": "5%",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/11556",
+        "tituloEncontrado": "CONTINENTAL ATR 265/60R18 CROSSCONTACT ATR",
+        "vsInterllantas": "+6.0%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:22:00.659Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:22:08.201Z"
+      }
+    }
+  },
+  "265/60R18|Continental|CrossContact LX25": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "CrossContact LX25",
+      "medida": "265/60R18"
+    },
+    "pvpInterllantas": 1091900,
+    "tiendas": {
+      "virtualllantas": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:22:09.622Z"
+      },
+      "tullanta": {
+        "found": true,
+        "priceNormal": 1289960,
+        "priceDiscount": 1119790,
+        "discountPct": 13,
+        "offerLabel": null,
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": null,
+        "url": "https://tullanta.com/llantas/continental/fr-crosscontact-lx25/265-60-18/26376",
+        "tituloEncontrado": "CONTINENTAL FR CROSSCONTACT LX25 265-60-18",
+        "vsInterllantas": "+2.6%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:22:09.831Z"
+      },
+      "larueda": {
+        "found": true,
+        "priceNormal": 1224756,
+        "priceDiscount": 1166434,
+        "discountPct": 5,
+        "offerLabel": "5%",
+        "benefits": [],
+        "warranty": null,
+        "url": "https://larueda.co/tienda/5276",
+        "tituloEncontrado": "CONTINENTAL CrossContact LX25 265/60R18 110H FR CrossContact LX25",
+        "vsInterllantas": "+6.8%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:22:15.449Z"
+      },
+      "alkosto": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:22:22.358Z"
+      }
+    }
+  },
+  "215/55R17|Continental|ContiPremiumContact 5": {
+    "ref": {
+      "marca": "Continental",
+      "familia": "ContiPremiumContact 5",
+      "medida": "215/55R17"
+    },
+    "pvpInterllantas": 505200,
+    "tiendas": {
+      "virtualllantas": {
+        "found": true,
+        "priceNormal": 889900,
+        "priceDiscount": 794900,
+        "discountPct": 11,
+        "offerLabel": "11%\n                DCTO",
+        "benefits": [
+          "envío gratis"
+        ],
+        "warranty": "5 años",
+        "url": "https://www.virtualllantas.com/llanta-continental-conti-premium-contact-5-215-55r17_22669",
+        "tituloEncontrado": "continental conti premium contact 5 215 55r17",
+        "vsInterllantas": "+57.3%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:22:27.329Z"
+      },
+      "tullanta": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:22:27.329Z"
+      },
+      "larueda": {
+        "found": false,
+        "status": "no_encontrado",
+        "lastChecked": "2026-05-21T21:22:28.046Z"
+      },
+      "alkosto": {
+        "found": true,
+        "priceNormal": 772900,
+        "priceDiscount": 689900,
+        "discountPct": 11,
+        "offerLabel": "-10%",
+        "benefits": [
+          "instalación gratis"
+        ],
+        "warranty": "1 años",
+        "url": "https://www.alkosto.com/llanta-continental-premiumcontact5-94v-215-55-r17/p/4019238733464",
+        "tituloEncontrado": "Llanta CONTINENTAL Premiumcontact5 94V 215/55 R17",
+        "vsInterllantas": "+36.6%",
+        "status": "exacto",
+        "lastChecked": "2026-05-21T21:22:42.842Z"
+      }
+    }
+  }
+}

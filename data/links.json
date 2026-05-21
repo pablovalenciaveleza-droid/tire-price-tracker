@@ -1,0 +1,112 @@
+{
+  "195/65R15|Continental|PowerContact 2": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/powercontact-2/195-65-15/26036",
+      "titulo": "CONTINENTAL POWERCONTACT 2 195-65-15"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/5040",
+      "titulo": "CONTINENTAL PowerContact 2 195/65R15 91H ContiPowerContact 2"
+    }
+  },
+  "215/65R16|Continental|CrossContact ATR": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-crosscontact-atr/215-65-16/26109",
+      "titulo": "CONTINENTAL FR CROSSCONTACT ATR 215-65-16"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/6103",
+      "titulo": "CONTINENTAL ATR 215/65R16 98H FR CCATR"
+    }
+  },
+  "215/65R16|Continental|CrossContact LX25": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-crosscontact-lx25/215-65-16/26108",
+      "titulo": "CONTINENTAL FR CROSSCONTACT LX25 215-65-16"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/12018",
+      "titulo": "CONTINENTAL CrossContact LX25 215/65R16 98H FR CCLX25"
+    }
+  },
+  "205/55R16|Continental|PowerContact 2": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-powercontact-2/205-55-16/26096",
+      "titulo": "CONTINENTAL FR POWERCONTACT 2 205-55-16"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/5061",
+      "titulo": "CONTINENTAL PowerContact 2 205/55R16 91H ContiPowerContact 2"
+    }
+  },
+  "175/70R14|Continental|PowerContact 2": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/power-contac-2/175-70-14/27051",
+      "titulo": "CONTINENTAL POWER CONTAC 2 175-70-14"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/6901",
+      "titulo": "CONTINENTAL PowerContact 2 175/70R14 84T ContiPowerContact 2"
+    }
+  },
+  "205/65R15|Continental|PowerContact 2": {
+    "virtualllantas": {
+      "url": "https://www.virtualllantas.com/llanta-continental-powercontact-2-205-65r15_22681",
+      "titulo": "continental powercontact 2 205 65r15"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/5073",
+      "titulo": "CONTINENTAL PowerContact 2 205/65R15 94T ContiPowerContact"
+    },
+    "alkosto": {
+      "url": "https://www.alkosto.com/llanta-continental-power-contact-2-205-65-r15-94t/p/051342184132",
+      "titulo": "Llanta CONTINENTAL Power Contact 2 205/65 R15 94T Automóvil"
+    }
+  },
+  "195/55R16|Continental|PowerContact 2": {
+    "alkosto": {
+      "url": "https://www.alkosto.com/llanta-continental-power-contact-2-195-55-r16-87h/p/051342194810",
+      "titulo": "Llanta CONTINENTAL Power Contact 2 195/55 R16 87H"
+    }
+  },
+  "225/45R17|Continental|ExtremeContact Sport": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-extremecontact-sport-sp02/225-45-17/26218",
+      "titulo": "CONTINENTAL FR EXTREMECONTACT SPORT SP02 225-45-17"
+    },
+    "alkosto": {
+      "url": "https://www.alkosto.com/llanta-continental-extreme-contact-sport-02-91w-225-45-r17/p/051342074617",
+      "titulo": "Llanta CONTINENTAL Extreme Contact Sport 02 91W 225/45 R17 Automóvil"
+    }
+  },
+  "265/60R18|Continental|CrossContact ATR": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-crosscontact-atr/265-60-18/26375",
+      "titulo": "CONTINENTAL FR CROSSCONTACT ATR 265-60-18"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/11556",
+      "titulo": "CONTINENTAL ATR 265/60R18 CROSSCONTACT ATR"
+    }
+  },
+  "265/60R18|Continental|CrossContact LX25": {
+    "tullanta": {
+      "url": "https://tullanta.com/llantas/continental/fr-crosscontact-lx25/265-60-18/26376",
+      "titulo": "CONTINENTAL FR CROSSCONTACT LX25 265-60-18"
+    },
+    "larueda": {
+      "url": "https://larueda.co/tienda/5276",
+      "titulo": "CONTINENTAL CrossContact LX25 265/60R18 110H FR CrossContact LX25"
+    }
+  },
+  "215/55R17|Continental|ContiPremiumContact 5": {
+    "virtualllantas": {
+      "url": "https://www.virtualllantas.com/llanta-continental-conti-premium-contact-5-215-55r17_22669",
+      "titulo": "continental conti premium contact 5 215 55r17"
+    },
+    "alkosto": {
+      "url": "https://www.alkosto.com/llanta-continental-premiumcontact5-94v-215-55-r17/p/4019238733464",
+      "titulo": "Llanta CONTINENTAL Premiumcontact5 94V 215/55 R17"
+    }
+  }
+}
