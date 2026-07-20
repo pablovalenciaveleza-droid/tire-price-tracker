@@ -17,7 +17,30 @@
       "Bash(git checkout *)",
       "Bash(npm install *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(p.scripts.test\\)\")",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(p.dependencies.cheerio\\)\")",
+      "Bash(node -e \"console.log\\(require\\('./package.json'\\).scripts.test, '| cheerio:', require\\('./package.json'\\).dependencies.cheerio\\)\")",
+      "Bash(node *)",
+      "Skill(update-config)",
+      "Bash(grep -oP '\\\\d{3}[.,]\\\\d{3}' tests/fixtures/virtualllantas.html)",
+      "Bash(grep -oP '\\\\d{3}[.,]\\\\d{3}' tests/fixtures/alkosto.html)",
+      "Skill(finishing-a-development-branch)",
+      "Bash(gh auth *)",
+      "Bash(grep -iE 'credential|\\\\.env$|e119a1f|\\\\.key$|service.*account')",
+      "Bash(grep -i '\\\\.json$')",
+      "Bash(git branch *)",
+      "Bash(git remote *)",
+      "Bash(GIT_SSH_COMMAND=\"ssh -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=15\" git push -u origin main)",
+      "Bash(GIT_SSH_COMMAND=\"ssh -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=15\" git push -u origin feature/comparador-precios)",
+      "Bash(git push *)",
+      "Bash(git merge *)",
+      "Bash(Get-ChildItem listado-*)",
+      "Bash(Select-Object Name, Length)",
+      "Skill(test-driven-development)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\pvalencia\\\\SCRAPING\\\\tire-price-tracker\\\\probe_alkosto.js\")",
+      "Bash(Remove-Item \"C:\\\\Users\\\\pvalencia\\\\SCRAPING\\\\tire-price-tracker\\\\probe_alkosto2.js\")",
+      "Bash(tee data/run13.log)"
     ]
   }
 }
